@@ -1,4 +1,4 @@
-# FE20 - Task Management Application Using useReducer.
+# FE20 - Task Management Application Using useReducer
 
 ## Task
 
